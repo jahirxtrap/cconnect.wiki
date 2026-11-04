@@ -136,14 +136,7 @@ with `link` takes a whole link instead.
 
 The desktop app registers `cconnect://` when it is installed, on Windows, macOS and Linux, and if it
 is already open the link reaches the window you have. On Android any browser hands the link to the
-app.
-
-The web app takes the same link with its own address in front, for whoever uses CConnect in the
-browser:
-
-```html
-<a href="https://app.cconnect.dev/install/mcp?name=fetch&command=uvx&arg=mcp-server-fetch">Add to CConnect</a>
-```
+app. The web app only takes these links inside the chat.
 
 ---
 
