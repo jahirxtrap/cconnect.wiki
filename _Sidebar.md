@@ -1,9 +1,7 @@
 **[[Home]]**
 
-**Using CConnect**
-- [[Run modes]]
-- [[Features]]
+**[README](https://github.com/jahirxtrap/cconnect#readme)**
 
-**Extending it**
+**Extending CConnect**
 - [[Install links]]
 - [[Packs]]
