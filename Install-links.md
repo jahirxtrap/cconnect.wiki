@@ -1,5 +1,5 @@
 Any web page, a chat message or Claude itself can hand CConnect something to install with a link:
-an MCP server, a plugin, a marketplace, an ACP agent or a pack of themes. CConnect opens it, shows
+an MCP server, a plugin, a marketplace, a skill, an ACP agent or a pack of themes. CConnect opens it, shows
 exactly what it is and what it runs, and installs nothing until you press **Install**.
 
 ```
@@ -11,6 +11,7 @@ cconnect://install/<kind>?<fields>
 | `mcp` | An MCP server for Claude Code | `name`, plus one of the [forms below](#mcp-servers) |
 | `plugin` | A Claude Code plugin | `name=<plugin>@<marketplace>`, optional `source` |
 | `marketplace` | A plugin marketplace | `source` |
+| `skill` | A skill from a git repository | `source`, optional `path` and `ref` |
 | `agent` | An ACP agent from the official registry | `id` |
 | `pack` | A `.ccpack` with themes, fonts or chat backgrounds | `url`, over https |
 
@@ -51,8 +52,9 @@ site that already offers one gets *Add to CConnect* by changing the start of its
 
 The dialog lists every environment variable and header the link brings, ready to fill in before
 installing, so a link can leave an API key empty for the user to type. The server goes into the
-user configuration of the Claude Code install of the active environment, the same as adding it from
-the Claude screen, and one with the same name is replaced after a notice.
+user configuration of the Claude Code install of the environment picked in the dialog, the active one
+unless you choose another, the same as adding it from the Claude screen, and one with the same name
+is replaced after a notice.
 
 ---
 
@@ -66,6 +68,23 @@ cconnect://install/marketplace?source=anthropics/claude-plugins-official
 A plugin is named the way Claude Code names it, `plugin@marketplace`. When that marketplace is not
 added yet, CConnect adds it from `source` first: `owner/repo` on GitHub, or a git URL. Without a
 `source`, the link only works for a marketplace the user already has.
+
+## Skills
+
+```text
+cconnect://install/skill?source=anthropics/skills&path=skills/pdf
+cconnect://install/skill?source=https://github.com/anthropics/skills/tree/main/skills/pdf
+```
+
+A skill is a folder with a `SKILL.md`. `source` is the repository, `owner/repo` on GitHub or an
+https git URL, `path` the folder inside it (left out when the skill is the whole repository) and
+`ref` the branch or tag when it is not the default one. A folder's address on GitHub works on its
+own too, so a link can be made by copying it from the browser.
+
+The CConnect server downloads only that folder and copies it to `~/.claude/skills/<folder name>`,
+leaving out `.git` and any symbolic link, so a skill cannot point at files on the server's machine.
+One with the same name is replaced after a notice, and a local plugin of that name is never
+touched. Open chats pick it up without restarting, and every account on the server gets it.
 
 ## ACP agents
 
@@ -117,7 +136,14 @@ with `link` takes a whole link instead.
 
 The desktop app registers `cconnect://` when it is installed, on Windows, macOS and Linux, and if it
 is already open the link reaches the window you have. On Android any browser hands the link to the
-app. The web app only takes these links inside the chat.
+app.
+
+The web app takes the same link with its own address in front, for whoever uses CConnect in the
+browser:
+
+```html
+<a href="https://app.cconnect.dev/install/mcp?name=fetch&command=uvx&arg=mcp-server-fetch">Add to CConnect</a>
+```
 
 ---
 
