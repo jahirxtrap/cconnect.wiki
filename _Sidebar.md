@@ -1,6 +1,14 @@
 **[[Home]]**
 
-**[README](https://github.com/jahirxtrap/cconnect#readme)**
+**Using CConnect**
+- [[Getting started]]
+- [[Run modes]]
+- [[Chat]]
+- [[Files and projects]]
+- [[Claude Code]]
+- [[The PC]]
+- [[Personalization]]
+- [[Configuration]]
 
 **Extending CConnect**
 - [[Install links]]

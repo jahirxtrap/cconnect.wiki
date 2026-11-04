@@ -86,8 +86,7 @@ Colours are `#rgb`, `#rgba`, `#rrggbb` or `#rrggbbaa`. The built-in themes to ex
 `solarized-light`, `tokyo-night`, `vscode-dark-modern`, `vscode-dark-plus`, `vscode-hc-dark`,
 `vscode-hc-light`, `vscode-light-modern` and `vscode-light-plus`.
 
-<details>
-<summary><b>Every colour and where it shows</b></summary>
+### Colours
 
 | Colour | Where it shows |
 |---|---|
@@ -122,8 +121,6 @@ Colours are `#rgb`, `#rgba`, `#rrggbb` or `#rrggbbaa`. The built-in themes to ex
 | `logo` | The tile of the CConnect logo, always dark: in a light theme a dark tone that fits its palette, never white. |
 | `logo-ring` | The faint full circle inside the logo, a tone between logo and logo-mark. |
 | `logo-mark` | The C and the prompt of the logo, in strong contrast with logo. |
-
-</details>
 
 ---
 
