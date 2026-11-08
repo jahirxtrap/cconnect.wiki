@@ -30,12 +30,20 @@ One backend can hold more than one Claude login. Add an account from the Claude
 screen and sign in without leaving the app: it hands you a link — copy it, open
 it on whatever device you like, approve the account there and paste the code
 back. Nothing is typed on the server, and each account keeps its own
-credentials, refreshed by the CLI as usual.
+credentials, refreshed by the CLI as usual, and its own plan: the models and
+fast mode offered for an account are the ones that account has.
 
-What they share is everything you'd want in common — the same conversation
-history, plugins and skills — so switching accounts only changes who pays for
-the turn, not what you see. MCP servers are copied over when the account is
-created, and can be re-synced later.
+Everything else is one configuration for all of them — conversation history,
+MCP servers, plugins, skills, settings and memories — so something added while
+using one account is there for every other, and switching accounts only changes
+who pays for the turn, not what you see.
+
+Signing in to an MCP server is a credential too, so each account keeps its own.
+An MCP server that asks for a sign-in lists the accounts in its card in the
+Claude screen, each with its status, and the list says how many of them are
+signed in: pick one to sign it in, again or out. The
+link opens anywhere; in a browser on the server it finishes by itself, and on
+another device the page it ends on won't load, so you paste its address back.
 
 Pick the account per chat from the composer bar, or set the server-wide default
 from the Claude screen's header (the usage shown there follows it, and its
