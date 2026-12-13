@@ -6,13 +6,13 @@ The backend runs local or public, and public has two providers.
 cconnect
 ```
 
-- Backend listens on `:8723`, no auth.
-- **From the same machine** — the desktop app, or a browser on the PC — use
-  `http://localhost:8723`. Nothing else to install.
-- **From another device**, both it and the PC need **Tailscale**, signed into the
-  same account: connect to the PC's tailnet IP (`100.x.x.x`) shown in the
-  Tailscale app, e.g. `http://100.x.x.x:8723`. No funnel needed. Tailscale is how
-  your phone reaches the PC here, not something the backend itself requires.
+*   Backend listens on `:8723`, no auth.
+*   **From the same machine** — the desktop app, or a browser on the PC — use
+    `http://localhost:8723`. Nothing else to install.
+*   **From another device**, both it and the PC need **Tailscale**, signed into the
+    same account: connect to the PC's tailnet IP (`100.x.x.x`) shown in the
+    Tailscale app, e.g. `http://100.x.x.x:8723`. No funnel needed. Tailscale is how
+    your phone reaches the PC here, not something the backend itself requires.
 
 ## Tailnet HTTPS (no token, never leaves your tailnet)
 
@@ -57,9 +57,7 @@ has a public IP and doesn't need a tunnel to be reachable, and for serving more
 than one backend from the same machine: each hostname routes to its own port and
 keeps its own token. With Caddy that's the whole config:
 
-```
-cc.example.com { reverse_proxy 127.0.0.1:8723 }
-```
+    cc.example.com { reverse_proxy 127.0.0.1:8723 }
 
 The certificate is Let's Encrypt's, so any name that resolves to the machine
 works — your own domain, a free `duckdns.org` subdomain, or nothing at all:

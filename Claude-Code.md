@@ -3,27 +3,27 @@
 The **Claude** screen is a remote manager for the Claude Code install on the
 PC:
 
-- See the active CLI version, switch where it comes from, update it, and read
-  the official changelog without leaving the app.
-- Browse any **marketplace** catalog and install **plugins** from the app;
-  enable, disable, update, or uninstall the ones you have. A plugin with a newer
-  version shows an **Update** tag, and one that needs a newer Claude Code says
-  so instead of showing as active.
-- Add or remove **MCP servers**, with the credentials or environment variables
-  they need, and marketplaces. A remote server can go to your account as a
-  **claude.ai connector** instead, to have it on the web, desktop and mobile too.
-- **Install from a link** an MCP server, a plugin, a marketplace, an ACP agent or
-  a pack, from a web page, a message or a card Claude offers; the app shows what
-  it runs before installing anything. The syntax is in the
-  [[Install links]].
-- Read the **skills** your plugins provide, and view or delete Claude's
-  **memories**, globally or per project.
-- Keep your own standing instructions in a **user prompt** editable from the
-  app — it rides along every conversation.
-- See your **plan usage** at a glance — a bar per limit window: current session,
-  this week with where it went by product, and the per-model weekly caps, each
-  with its reset time.
-- Keep several **Claude accounts** on one backend and switch between them.
+*   See the active CLI version, switch where it comes from, update it, and read
+    the official changelog without leaving the app.
+*   Browse any **marketplace** catalog and install **plugins** from the app;
+    enable, disable, update, or uninstall the ones you have. A plugin with a newer
+    version shows an **Update** tag, and one that needs a newer Claude Code says
+    so instead of showing as active.
+*   Add or remove **MCP servers**, with the credentials or environment variables
+    they need, and marketplaces. A remote server can go to your account as a
+    **claude.ai connector** instead, to have it on the web, desktop and mobile too.
+*   **Install from a link** an MCP server, a plugin, a marketplace, an ACP agent or
+    a pack, from a web page, a message or a card Claude offers; the app shows what
+    it runs before installing anything. The syntax is in the
+    \[\[Install links]].
+*   Read the **skills** your plugins provide, and view or delete Claude's
+    **memories**, globally or per project.
+*   Keep your own standing instructions in a **user prompt** editable from the
+    app — it rides along every conversation.
+*   See your **plan usage** at a glance — a bar per limit window: current session,
+    this week with where it went by product, and the per-model weekly caps, each
+    with its reset time.
+*   Keep several **Claude accounts** on one backend and switch between them.
 
 ### Multiple accounts
 
@@ -92,26 +92,26 @@ and its options are edited from there.
 On top of plain Claude Code, the backend ships a few helpers so they're
 available out of the box from the phone:
 
-- **Cross-project progress check.** Ask things like _"how's the README I left
-  running in <other-project> going?"_ and Claude summarizes that other
-  session's latest activity into Done / Pending / Files touched / Next step,
-  without you having to open it.
-- **Editable system prompt.** Your personal additions go in the user prompt,
-  edited straight from the Claude screen.
-- **ACP agents.** A view for either panel runs agents that speak the Agent
-  Client Protocol, such as Copilot, Codex or Gemini, installed from the
-  official catalog or added by hand, with their chats listed on the left like
-  Claude's. They hand you files and answer with galleries, PDFs and next-step
-  buttons like Claude does, show the account they use, and a new chat starts
-  with the model and options you last picked for that agent. With chats opening
-  in a terminal they run in `cconnect-acp`, which looks like Claude Code and
-  offers what the app's view does: their commands and settings, signing in,
-  their questions as forms, and files limited to the chat's folder and its
-  shared folder.
-- **Delegation.** Claude can hand a task to another AI and get its answer
-  back: an ACP agent, an agent CLI added under ACP agents, or another of your
-  Claude accounts once its sheet says Claude can use it. Claude can also install
-  an agent from the catalog when you ask.
-- **Its own setup.** Ask Claude to install, update, turn on and off or uninstall
-  plugins, marketplaces, MCP servers and skills, as the Claude screen does. Each
-  built-in tool can be turned off under **Tools** in the server settings.
+*   **Cross-project progress check.** Ask things like *"how's the README I left
+    running in <other-project> going?"* and Claude summarizes that other
+    session's latest activity into Done / Pending / Files touched / Next step,
+    without you having to open it.
+*   **Editable system prompt.** Your personal additions go in the user prompt,
+    edited straight from the Claude screen.
+*   **ACP agents.** A view for either panel runs agents that speak the Agent
+    Client Protocol, such as Copilot, Codex or Gemini, installed from the
+    official catalog or added by hand, with their chats listed on the left like
+    Claude's. They hand you files and answer with galleries, PDFs and next-step
+    buttons like Claude does, show the account they use, and a new chat starts
+    with the model and options you last picked for that agent. With chats opening
+    in a terminal they run in `cconnect-acp`, which looks like Claude Code and
+    offers what the app's view does: their commands and settings, signing in,
+    their questions as forms, and files limited to the chat's folder and its
+    shared folder.
+*   **Delegation.** Claude can hand a task to another AI and get its answer
+    back: an ACP agent, an agent CLI added under ACP agents, or another of your
+    Claude accounts once its sheet says Claude can use it. Claude can also install
+    an agent from the catalog when you ask.
+*   **Its own setup.** Ask Claude to install, update, turn on and off or uninstall
+    plugins, marketplaces, MCP servers and skills, as the Claude screen does. Each
+    built-in tool can be turned off under **Tools** in the server settings.

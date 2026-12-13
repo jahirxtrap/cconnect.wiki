@@ -4,21 +4,21 @@ The Claude Code CLI is the only requirement on top of the `cconnect` command. A
 handful of features use a program of their own, worth installing if you want the
 full set; none of them is needed to start the server.
 
-- **Tailscale** — the `expose tailscale` mode and its QR pairing. Without it
-  you're limited to local access, unless you front the backend yourself.
-- **Caddy** (or nginx, or any reverse proxy) — the `expose caddy` mode. It's a
-  service you configure and leave running; CConnect never starts or stops it.
-- **git** — the Claude screen clones plugin marketplaces with it, and Project
-  files shows a repository's changes, diffs and commits through it.
-- **rar** — compressing to `.rar` in the file manager: WinRAR on Windows, the
-  `rar` package on Debian and Ubuntu, Homebrew's `rar` on macOS. Opening and
-  extracting `.rar`, and every other format, works out of the box.
-- **Node.js** — the ACP agents the catalog ships as npm packages. Python ones
-  install with **uv** when it is on the `PATH`, and with pip otherwise.
-- **ssh** — the OpenSSH client opens the tunnel of a database connection that
-  only another machine can reach. It signs in with a key or an agent, never a
-  password. The database drivers are installed by the Databases panel when a
-  connection needs one.
+*   **Tailscale** — the `expose tailscale` mode and its QR pairing. Without it
+    you're limited to local access, unless you front the backend yourself.
+*   **Caddy** (or nginx, or any reverse proxy) — the `expose caddy` mode. It's a
+    service you configure and leave running; CConnect never starts or stops it.
+*   **git** — the Claude screen clones plugin marketplaces with it, and Project
+    files shows a repository's changes, diffs and commits through it.
+*   **rar** — compressing to `.rar` in the file manager: WinRAR on Windows, the
+    `rar` package on Debian and Ubuntu, Homebrew's `rar` on macOS. Opening and
+    extracting `.rar`, and every other format, works out of the box.
+*   **Node.js** — the ACP agents the catalog ships as npm packages. Python ones
+    install with **uv** when it is on the `PATH`, and with pip otherwise.
+*   **ssh** — the OpenSSH client opens the tunnel of a database connection that
+    only another machine can reach. It signs in with a key or an agent, never a
+    password. The database drivers are installed by the Databases panel when a
+    connection needs one.
 
 ## Configuration
 

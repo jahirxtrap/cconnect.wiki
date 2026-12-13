@@ -2,9 +2,7 @@ Any web page, a chat message or Claude itself can hand CConnect something to ins
 an MCP server, a plugin, a marketplace, a skill, an ACP agent or a pack of themes. CConnect opens it, shows
 exactly what it is and what it runs, and installs nothing until you press **Install**.
 
-```
-cconnect://install/<kind>?<fields>
-```
+    cconnect://install/<kind>?<fields>
 
 | Kind | Installs | Fields |
 |---|---|---|
@@ -17,7 +15,7 @@ cconnect://install/<kind>?<fields>
 
 Values are URL-encoded like any query string, and a field that repeats keeps its order.
 
----
+***
 
 ## MCP servers
 
@@ -55,7 +53,7 @@ installing, so a link can leave an API key empty for the user to type. The serve
 environment picked in the dialog, the same as adding it from the Claude screen, and one with the
 same name is replaced after a notice.
 
----
+***
 
 ## Plugins and marketplaces
 
@@ -101,9 +99,9 @@ cconnect://install/pack?url=https://example.com/themes/midnight.ccpack
 The CConnect server downloads the file (https only, up to 500 MB) and checks that it is a valid pack,
 then the app shows the same dialog as opening a `.ccpack`: what it brings, **Install**, and **Use**
 when its author picked what to apply. Nothing is kept until you install it. How to make one is in
-[[Packs]].
+\[\[Packs]].
 
----
+***
 
 ## In the chat
 
@@ -135,7 +133,7 @@ The desktop app registers `cconnect://` when it is installed, on Windows, macOS 
 is already open the link reaches the window you have. On Android any browser hands the link to the
 app. The web app only takes these links inside the chat.
 
----
+***
 
 ## Safety
 

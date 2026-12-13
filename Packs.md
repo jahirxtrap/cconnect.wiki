@@ -18,7 +18,7 @@ midnight.ccpack
 Every section is optional, but a pack has to bring at least one of them. pack.json sits at the root
 of the zip, not inside a folder.
 
----
+***
 
 ## pack.json
 
@@ -47,7 +47,7 @@ of the zip, not inside a folder.
 
 Each file's id is its name in lowercase with dashes: `themes/Midnight Dark.json` is `midnight-dark`.
 
----
+***
 
 ## Themes
 
@@ -122,7 +122,7 @@ Colours are `#rgb`, `#rgba`, `#rrggbb` or `#rrggbbaa`. The built-in themes to ex
 | `logo-ring` | The faint full circle inside the logo, a tone between logo and logo-mark. |
 | `logo-mark` | The C and the prompt of the logo, in strong contrast with logo. |
 
----
+***
 
 ## Terminal palettes
 
@@ -171,7 +171,7 @@ with the same name sets how it shows:
 | `saturation` | 0 to 200 |
 | `x`, `y` | 0 to 100, where a `cover` image is anchored |
 
----
+***
 
 ## Limits
 
@@ -185,7 +185,7 @@ offers to install it.
 
 ## Share it
 
-- **As a file.** Open it from the chat, from Shared, from your desktop or from any app on Android, or
-  use **Packs → Import pack**.
-- **As a link.** Host it anywhere over https and link to
-  `cconnect://install/pack?url=https://…/midnight.ccpack`, see [[Install links]].
+*   **As a file.** Open it from the chat, from Shared, from your desktop or from any app on Android, or
+    use **Packs → Import pack**.
+*   **As a link.** Host it anywhere over https and link to
+    `cconnect://install/pack?url=https://…/midnight.ccpack`, see \[\[Install links]].
