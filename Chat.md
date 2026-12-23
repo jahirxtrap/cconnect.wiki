@@ -165,11 +165,8 @@ there: `/account` opens the chat again on another of your accounts, whose name
 shows at the bottom right, `/yolo` turns YOLO on or off, and `/quick` opens the
 quick chat in a pane. After `/account` or `/yolo` and a first letter, the
 accounts or `on` and `off` show as suggestions to pick. On a provider account
-`/model` lists that provider's models, with a filter when there are many. What
-Claude suggests next shows there as buttons too: a click sends it, or leaves it
-in the box to finish when it ends in `…`. **Claude Code screen** picks its full or
-classic layout; in the classic one the suggestions are links that only fill in
-the box. A chat works in one place at a time: writing in the app's view
+`/model` lists that provider's models, with a filter when there are many. **Claude Code screen** picks its full or
+classic layout. A chat works in one place at a time: writing in the app's view
 closes its terminal, and a chat still working in the app waits until it ends or
 you choose **Open here**.
 
