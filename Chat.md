@@ -82,8 +82,8 @@ shares it.
 
 **Right-click** opens CConnect's own menu: Copy, Reply to the selection, Capture
 the selection and Select all on selected text, Open and Copy link on a link, and
-the image's own menu in the viewer and the gallery. Shift + right-click brings
-the system's menu.
+the image's own menu in the viewer and the gallery. On the button of a side panel
+it offers **Reset size**. Shift + right-click brings the system's menu.
 
 Links and the files you mention with `@` show as links inside your own messages
 too, with the file's icon. An external link asks before it opens, in the chat, in
@@ -177,7 +177,9 @@ project and environment — start a long task in one, switch to another, and com
 back to find it where you left it. Desktop and web get a tab bar; on mobile a
 switcher does the same. Open any chat or session in a new tab, reorder them, and
 on desktop reach for the keyboard (Ctrl+T to open, Ctrl+W to close, Ctrl+Tab to
-cycle), on chat and ACP agent tabs alike. A new tab starts with the model,
+cycle, Ctrl+1–8 for a tab by its place and Ctrl+9 for the last), the same keys on
+chat, ACP agent, terminal, browser and mod tabs. A middle click or Ctrl+click on a chat
+of the list opens it in a tab without leaving the one you are in. A new tab starts with the model,
 effort and permission mode of the tab shown in its panel. Chats and ACP agents open in either panel, each panel with its own
 tabs: a tab drags from one bar to the other, **Swap panels** in the panel menu
 trades the two, and the list on the left shows the chats of the panel you are
