@@ -27,18 +27,28 @@ message you send while Claude works goes into the chat at once, and Claude
 answers it right away in a line under it without stopping the task; it acts on
 what you asked at its next step. Claude Code gives no quick replies while a mod
 is enabled or with a model provider's account, so messages wait in the queue as
-if it were off. A message another
-Claude session sends while it runs in a different permission mode waits in the
-chat until you allow it.
+if it were off.
+
+**Chats write to each other.** Ask Claude to tell another chat something, by its
+name, and it does, also when that chat is closed: CConnect starts it in the
+background with the account, model and permission mode of the one that writes. When
+several chats share the name, Claude sees what each one is about and picks the one
+that fits, or asks you which. The **Send message** row has a button that opens the
+chat in a tab. A message from a chat in a different permission mode waits in the
+other one until you allow it, once or with **Always allow**, which Settings →
+Server → Sessions lists and takes back. With a project locked, only its own chats
+are in reach. From a terminal, or over SSH from another machine, `cconnect send`
+does the same: see \[\[Getting started]].
 
 **Questions come as forms.** When Claude needs something from you it asks in
 the chat itself — choices, text fields, toggles and a note kept apart from the
 answer — and longer questions arrive as pages you move through. An MCP server
 that needs a value or wants you to open a page asks the same way. Replies can
-carry more than text too: galleries, audio, PDFs and live previews, plus
-drawings once **Drawings in replies** is on in Settings → Tools: a checklist or a
-diagram sketched right in the reply, that opens large like an image to save,
-share or save to Shared. Ask what the session is spending and the plan usage is
+carry more than text too: galleries, audio, PDFs, office documents, ebooks and
+live previews, each with a tag that says the file's extension, plus drawings
+once **Drawings in replies** is on in Settings → Tools: a checklist or a diagram
+sketched right in the reply, that opens large like an image to save, share or save
+to Shared. Ask what the session is spending and the plan usage is
 drawn in the chat, and ask it to compact and it does.
 
 **Attachments** travel with your message: tap the clip, pick any files, or
@@ -150,11 +160,11 @@ adds to the status under the chat's title how long it has been working, and
 
 **Code mode**, in Settings → Generation, has Claude write a short program that
 calls its tools, MCP ones included, instead of calling them one by one. Each
-program shows as a **Script** row that opens to its edits, the messages it sent
-and its queries, and starts open once it edits a file. **Show details**, beside
-its arrow, lists everything it did in order, starting with what Claude said the
-program does, and pressed again leaves the row as it was. Not every model
-supports it.
+program shows as a **Script** row that opens to everything it did in order,
+starting with what Claude said the program does. Closed, a program that edited a
+file keeps its edits in sight under the row, with the messages it sent and its
+queries. **Edits**, beside its arrow, hides or shows them in every script at
+once, and is remembered. Not every model supports it.
 
 **Open chats in** Settings → Interface chooses between **CConnect** and
 **Terminal**, where each chat tab runs Claude Code itself in a terminal on the
@@ -171,6 +181,10 @@ classic layout. A chat works in one place at a time: writing in the app's view
 closes its terminal, and a chat still working in the app waits until it ends or
 you choose **Open here**.
 
+What Claude, or an ACP agent, suggests as a next step shows there as buttons under
+the answer: a click sends it, or writes it for you to finish when it ends in `…`.
+On the classic layout they are links that write the text without sending it.
+
 ## Tabs
 
 Keep several chats open at once, each in its own tab with its own session,
@@ -180,7 +194,8 @@ switcher does the same. Open any chat or session in a new tab, reorder them, and
 on desktop reach for the keyboard (Ctrl+T to open, Ctrl+W to close, Ctrl+Tab to
 cycle, Ctrl+1–8 for a tab by its place and Ctrl+9 for the last), the same keys on
 chat, ACP agent, terminal, browser and mod tabs. A middle click or Ctrl+click on a chat
-of the list opens it in a tab without leaving the one you are in. A new tab starts with the model,
+of the list opens it in a tab without leaving the one you are in. Closing a tab
+goes back to the one you were in before it. A new tab starts with the model,
 effort and permission mode of the tab shown in its panel. Chats and ACP agents open in either panel, each panel with its own
 tabs: a tab drags from one bar to the other, **Swap panels** in the panel menu
 trades the two, and the list on the left shows the chats of the panel you are
